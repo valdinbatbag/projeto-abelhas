@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Abelhas - Construção Web</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="py-5 text-center shadow-sm">
+        <h1 class="display-4 fw-bold">Mundo das Abelhas</h1>
+        <nav class="navbar navbar-expand-lg justify-content-center">
+            <ul class="nav">
+                <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+                <li class="nav-item"><a class="nav-link" href="#video">Vídeo</a></li>
+                <li class="nav-item"><a class="nav-link" href="#curiosidades">Curiosidades</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+   
+    <main class="container my-5">
+        
+        <section id="sobre" class="mb-5 text-center">
+            <h2 class="mb-4">A Importância das Abelhas no Mundo</h2>
+            <div class="row align-items-center">
+                <div class="col-md-7 text-start">
+                    <p>As abelhas são muito mais do que apenas insetos que produzem mel; elas são os verdadeiros engenheiros dos ecossistemas terrestres. Através do processo de <strong>polinização</strong>, elas permitem que as plantas se reproduzam[cite: 3].</p>
+                    <p>Estima-se que cerca de um terço de tudo o que comemos dependa diretamente do trabalho incansável das abelhas. Sem elas, nossa dieta seria drasticamente reduzida[cite: 3].</p>
+                </div>
+                <div class="col-md-5">
+                    <img src="./img/istockphoto-516980350-612x612.jpg" class="img-fluid rounded shadow" alt="Abelha">
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="galeria" class="my-5">
+            <h2 class="text-center mb-4">Galeria de Fotos</h2>
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <img src="./img/uma-exibicao-vibrante-da-beleza-da-natureza-uma-abelha-coletando-nectar-de-uma-flor-roxa-em-um-prado_143683-12052.jpg" class="img-fluid rounded h-100 object-fit-cover shadow-sm" alt="Coleta">
+                </div>
+                <div class="col-12 col-md-4">
+                    <img src="./img/abelhas-trabalhando-no-favo-de-mel-quadros-de-uma-colmeia-de-abelhas-apicultura_116317-2701.jpg" class="img-fluid rounded h-100 object-fit-cover shadow-sm" alt="Trabalho">
+                </div>
+                <div class="col-12 col-md-4">
+                    <img src="./img/potes-de-mel.jpg" class="img-fluid rounded h-100 object-fit-cover shadow-sm" alt="Resultado">
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="video" class="my-5 text-center">
+            <h2 class="mb-4">Vídeo Educativo</h2>
+            <div class="ratio ratio-16x9 mx-auto shadow rounded overflow-hidden" style="max-width: 800px;">
+                <video controls>
+                    <source src="./video/Clipto AI Video Downloader A IMPORTÂNCIA DAS ABELHAS.mp4" type="video/mp4">
+                    <track src="./video/Clipto AI Video Downloader A IMPORTÂNCIA DAS ABELHAS.vtt" kind="subtitles" srclang="pt" label="Português" default>
+                </video>
+            </div>
+            <p class="mt-3 text-muted">A importância das abelhas.</p>
+        </section>
+
+        <hr>
+
+        <section id="curiosidades" class="my-5">
+            <div class="row">
+                <div class="col-md-6">
+                    <h2 class="mb-4">5 Curiosidades</h2>
+                    <ul class="list-group list-group-flush shadow-sm rounded">
+                        <li class="list-group-item">Produzem mel através do néctar.</li>
+                        <li class="list-group-item">A abelha rainha pode viver até 5 anos.</li>
+                        <li class="list-group-item">Existem mais de 20.000 espécies no mundo.</li>
+                        <li class="list-group-item">Uma colmeia pode ter até 60.000 abelhas.</li>
+                        <li class="list-group-item">Elas se comunicam através de "danças"[cite: 3].</li>
+                    </ul>
+                </div>
+                <div id="dados" class="col-md-6 mt-4 mt-md-0">
+                    <h2 class="mb-4">Tipos de Abelhas</h2>
+                    <div class="table-responsive">
+                        <table class="table table-hover table-bordered shadow-sm">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th>Tipo</th>
+                                    <th>Função</th>
+                                    <th>Vida</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Rainha</td><td>Botar ovos</td><td>2 a 5 anos</td></tr>
+                                <tr><td>Operária</td><td>Limpeza e coleta</td><td>45 dias</td></tr>
+                                <tr><td>Zangão</td><td>Fecundar a rainha</td><td>Semanas</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="contato" class="my-5">
+            <div class="card mx-auto shadow border-0" style="max-width: 600px;">
+                <div class="card-body p-4">
+                    <h2 class="text-center mb-4">Entre em Contato</h2>
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Nome:</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">E-mail:</label>
+                            <input type="email" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Mensagem:</label>
+                            <textarea class="form-control" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-warning w-100 fw-bold py-2 shadow-sm">ENVIAR MENSAGEM</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-4 text-center">
+        <p class="mb-0">&copy; 2026 - Desenvolvido por Edvaldo Neto Carvalho de Lima - Disciplina de Construção Web</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
