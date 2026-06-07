@@ -1,10 +1,25 @@
-
 body {
-    background-color: #fef3c7; /* Amarelo mel */
+    background-color: #fef3c7; 
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: #451a03;
+    transition: background-color 0.4s, color 0.4s;
 }
 
+
+body.dark-mode {
+    background-color: #1e1b4b; 
+    color: #fef3c7;
+}
+
+body.dark-mode h2 {
+    color: #fbbf24;
+    border-bottom: 3px solid #fbbf24;
+}
+
+body.dark-mode .card, body.dark-mode .list-group-item, body.dark-mode .table {
+    background-color: #312e81 !important;
+    color: #fef3c7 !important;
+}
 
 header {
     background-color: #92400e;
@@ -16,9 +31,9 @@ header h1 {
     letter-spacing: 2px;
 }
 
-
 nav a {
     color: #fbbf24 !important;
+    font-family: 'Times New Roman', Times, serif;
     font-weight: bold;
     text-transform: uppercase;
     transition: 0.3s;
@@ -28,14 +43,12 @@ nav a:hover {
     color: #fff !important;
 }
 
-
 h2 {
     color: #92400e;
     border-bottom: 3px solid #b45309;
     display: inline-block; 
     padding-bottom: 5px;
 }
-
 
 .col-md-4 img {
     border: 5px solid #451a03;
@@ -46,7 +59,6 @@ h2 {
     transform: scale(1.05);
 }
 
-
 .table {
     background-color: #fff;
 }
@@ -55,7 +67,6 @@ h2 {
     background-color: #b45309 !important;
     border-color: #b45309 !important;
 }
-
 
 footer {
     background: #451a03;
